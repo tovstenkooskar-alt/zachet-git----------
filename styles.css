@@ -1,0 +1,10 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+color: #18322a;
+}
+.page {
+max-width: 720px;
+margin: 48px auto;
+padding: 32px;
+}
